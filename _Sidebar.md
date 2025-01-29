@@ -1,11 +1,6 @@
 # Table of content
 - [Home](#MetroVR)
 - [Installation guide](#installation-guide)
-    - [Build your own apk](#build-your-own-apk)
-        - [Prerequisites](#prerequisites)
-        - [Create the export preset](#create-the-export-preset)
-        - [Building on your headset](#building-on-your-headset)
-    - [Use an already existing apk](#use-an-already-existing-apk)
 - [Programming guide](#programming-guide)
     - [How to create an asset in Blender](#how-to-create-an-asset-in-blender)
     - [How to add an asset](#how-to-add-an-asset)
