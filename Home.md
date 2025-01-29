@@ -4,4 +4,6 @@ This is a virtual reality video game developped for a software engineering proje
   
 Thank you for playing our game on behalf of the whole team, if you want to contact us, feel free to join our [official discord server](https://youtu.be/dQw4w9WgXcQ). Enjoy ;)  
 
+![407928407-f49ad55d-7343-423e-bd61-eda568dc19b2-removebg-preview](https://github.com/user-attachments/assets/ff9d7621-0acd-4fe2-8c29-fd566cf1ccf6)
+
 Learn more in our [Installation guide](https://github.com/dallatIkes/projetGL/wiki/Installation-guide) and [Programming guide](#programming-guide).
