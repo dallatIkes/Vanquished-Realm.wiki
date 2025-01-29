@@ -1,4 +1,5 @@
 # Table of content
+- [Home](#MetroVR)
 - [Installation guide](#installation-guide)
     - [Build your own apk](#build-your-own-apk)
         - [Prerequisites](#prerequisites)
