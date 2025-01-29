@@ -1,5 +1,5 @@
 # Table of content
-- [Home](#MetroVR)
+- [Home](https://github.com/dallatIkes/projetGL/wiki)
 - [Installation guide](https://github.com/dallatIkes/projetGL/wiki/Installation-guide)
 - [Programming guide](#programming-guide)
     - [How to create an asset in Blender](#how-to-create-an-asset-in-blender)
