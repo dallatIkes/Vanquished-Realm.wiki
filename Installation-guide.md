@@ -2,6 +2,14 @@
 
 In order to install the project and build the game in yout VR headset, you need the game ``.apk`` file. To doo so, you have the choice between pulling the project and compiling the ``.apk`` file and building it on the VR headset with Godot or if you already have the ``.apk`` file, you can directly build it on the headset with the [Meta Quest Developer Hub](https://developers.meta.com/horizon/documentation/unity/ts-odh/) app.
 
+# Contents
+
+- [Build your own apk](#build-your-own-apk)
+   - [Prerequisites](#prerequisites)
+   - [Create the export preset](#create-the-export-preset)
+   - [Building on your headset](#building-on-your-headset)
+- [Use an already existing apk](#use-an-already-existing-apk)
+
 ## Build your own apk
 
 ### Prerequisites
