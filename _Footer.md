@@ -1,2 +1,2 @@
-**A Team Kiwi original game**  
+**A Team Kiwi original game 🥝**  
 [Discord]() **|** [Twitter]()
