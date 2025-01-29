@@ -9,4 +9,4 @@
 - [How to create a range weapon](#how-to-create-a-range-weapon)
 - [How to create a spell](#how-to-create-a-spell)
 - [How to create an enemy](#how-to-create-an-enemy)
-- [How to create a UI](#how-to-create-a-ui)
+- [How to create a UI](https://github.com/dallatIkes/projetGL/wiki/How-to-create-an-interactive-UI)
