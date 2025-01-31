@@ -1,3 +1,12 @@
+# About
+
+This page is dedicated to general tips and tricks for working with the development tools used in our project.
+
+## Content
+- [How to Detect When a Button is Pressed](#how-to-detect-when-a-button-is-pressed)
+- [How to Create an Asset in Blender](#how-to-create-an-asset-in-blender)
+- [How to Add an Asset](#how-to-add-an-asset)
+
 # How to detect when a button is pressed
 
 To detect when a button is pressed, follow these steps:
@@ -27,6 +36,10 @@ To detect when a button is pressed, follow these steps:
      ![image15](https://github.com/user-attachments/assets/ef6c4cf8-d066-4d62-ad3f-59a817bb1c89)
 
 
-### Additional Tips:
+## Additional Tips:
 - Ensure the button name matches the one defined in the **Input Map** in your project settings.  
 - Test your implementation by pressing the button in the VR environment to verify detection.
+
+# How to create an asset in blender
+
+# How to add an asset 
