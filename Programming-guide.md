@@ -1,6 +1,6 @@
 # Programming guide
 
-- [How to detect when a button is pressed](https://github.com/dallatIkes/projetGL/wiki/How-to-detect-when-a-button-is-pressed)  
+- [Developper's-Tips](https://github.com/dallatIkes/projetGL/wiki/Developper's-Tips)  
 - [[How to create a pickable object|https://github.com/dallatIkes/projetGL/wiki/How-to-Create-a-Pickable-Object]]
 - [[How to create a UI|https://github.com/dallatIkes/projetGL/wiki/How-to-create-an-interactive-UI]]
 
