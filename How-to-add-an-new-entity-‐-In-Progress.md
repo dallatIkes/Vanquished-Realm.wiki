@@ -41,7 +41,7 @@ Now, we will see how to create your entity. The first step is to create a new sc
 
 Your new node need to inherit from the node CharacterBody3D.
 
-*****
+![image4](https://github.com/user-attachments/assets/1b0ce5b3-29c7-4669-a5e8-f96d64b33d54)
 
 ### Add node to your entity
 
