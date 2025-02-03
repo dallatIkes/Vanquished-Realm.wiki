@@ -26,7 +26,7 @@ To do this, check if all of the element of your map are a son of a Node Navigati
 
 After that, you have to precalculate this area. To do this, you have to click on the NavigationRegion3D, the, click on button here :
 
-******
+![image2](https://github.com/user-attachments/assets/ffa6e633-ff6c-450c-8459-7b34c0693750)
 
 Well done, you have now a NavigationRegion3D for your new entity !!!
 
