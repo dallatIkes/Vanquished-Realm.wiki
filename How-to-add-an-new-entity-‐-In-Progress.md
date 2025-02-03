@@ -49,7 +49,7 @@ You have now your new entity but it doesn't have anything. You need to add to he
 
 The first node to implement is a MeshInstance3D to see your entity (see the documentation "how to add a sprite" for a better visual). 
 
-*****
+![Capture d’écran du 2025-02-03 23-18-42](https://github.com/user-attachments/assets/0e5fccf2-9e3a-419f-8067-a498e383c508)
 
 Choose a shape for your entity, Capsule3D for example.
 
