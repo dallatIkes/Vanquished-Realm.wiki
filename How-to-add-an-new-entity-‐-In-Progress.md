@@ -73,14 +73,17 @@ Well done, you have now your entity ...
 
 ... but if you launch your game, you will not see your entity. You need to add it into your map. To do this, I recommend you to create a Node3D, son of your map's node, and called "Entity" to tidy all of your entity here.
 
+![image10](https://github.com/user-attachments/assets/2dc24468-68f1-4bf4-9b5a-f9c6fa374bf7)
+
 Next, drag and drop your entity's scene from your file explorer into your node "Entity".
 
+![Capture d’écran du 2025-02-03 23-40-18](https://github.com/user-attachments/assets/f5ed1ed9-ca0e-487a-a2ff-eafaafb83ae4)
 
 Now, you should see your entity on your map.
 
+![image12](https://github.com/user-attachments/assets/40b3a7d2-eedf-4a4d-a8af-a29c4b890d55)
 
 You can place now your entity directly in the viewport at its spawnpoint.
-
 
 ### Add a script to your entity
 
