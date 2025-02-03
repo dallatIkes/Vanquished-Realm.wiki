@@ -49,15 +49,17 @@ You have now your new entity but it doesn't have anything. You need to add to he
 
 The first node to implement is a MeshInstance3D to see your entity (see the documentation "how to add a sprite" for a better visual). 
 
-![Capture d’écran du 2025-02-03 23-18-42](https://github.com/user-attachments/assets/0e5fccf2-9e3a-419f-8067-a498e383c508)
+![image5](https://github.com/user-attachments/assets/f3bf0442-db10-4bea-96d7-612e633cd8c3)
 
 Choose a shape for your entity, Capsule3D for example.
 
-*****
+![image6](https://github.com/user-attachments/assets/1b4a501f-5cc8-4163-a598-5c86a9608534)
 
 The next thing to implement is a CollisionShape3D, else your entity doesn't have collision and goes through the floor.
 
-*****
+![image7](https://github.com/user-attachments/assets/db9ba28b-6e05-4bef-ab60-03dc28ced6df)
+
+Then,add a square shape to your collision shape :
 
 Well done, you have now your entity ...
 
