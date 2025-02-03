@@ -107,9 +107,9 @@ Now, you have to choose the behavior of your entity.
 
 All of the entity have 2 modes, the passive mode and the aggressive mode. 
 
-The passive mode is when the entity hasn't detected the player and you can choose between 3 behaviors.
+The passive mode is when the entity hasn't detected the player and you can choose between [3 behavior](https://github.com/dallatIkes/projetGL/wiki/Passive-Behavior-and-Movement-Catalogue-of-an-Entity).
 
-The aggressive mode is when the entity has detected the player and you can choose between 5 behaviors.
+The aggressive mode is when the entity has detected the player and you can choose between [5 behaviors](https://github.com/dallatIkes/projetGL/wiki/Aggressive-Behavior-and-Movement-Catalogue-of-an-Entity).
 
 You must also choose how your entity can detect player.
 
