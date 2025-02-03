@@ -61,6 +61,12 @@ The next thing to implement is a CollisionShape3D, else your entity doesn't have
 
 Then,add a square shape to your collision shape :
 
+![image8](https://github.com/user-attachments/assets/6c110804-3cc2-4b9a-806f-c97da9b78239)
+
+You need to modify the size of your collison box ((1,2,1) for a basic mesh) :
+
+![image9](https://github.com/user-attachments/assets/6508aeba-134e-4774-889c-6b12918d55a4)
+
 Well done, you have now your entity ...
 
 ### Add the entity into your map
