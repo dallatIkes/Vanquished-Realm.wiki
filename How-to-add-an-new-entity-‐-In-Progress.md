@@ -37,7 +37,7 @@ Well done, you have now a NavigationRegion3D for your new entity !!!
 
 Now, we will see how to create your entity. The first step is to create a new scene in your folder. For this example, I have created a new entity called "Tuto" in my folder **Entities->Creature->Scenes** but it doesn't matter.
 
-*****
+![image3](https://github.com/user-attachments/assets/35d1644b-64b6-45bf-ae04-57efd6e5dcc6)
 
 Your new node need to inherit from the node CharacterBody3D.
 
