@@ -6,6 +6,7 @@ This page is dedicated to general tips and tricks for working with the developme
 - [How to Detect When a Button is Pressed](#how-to-detect-when-a-button-is-pressed)
 - [How to Create an Asset in Blender](#how-to-create-an-asset-in-blender)
 - [How to Add an Asset](#how-to-add-an-asset)
+- [How to Add a plugin in Godot](#how-to-add-a-plugin-in-godot)
 
 # How to detect when a button is pressed
 
@@ -43,3 +44,5 @@ To detect when a button is pressed, follow these steps:
 # How to create an asset in blender
 
 # How to add an asset 
+
+# How to add a plugin in Godot
