@@ -1,0 +1,142 @@
+# How to add an new entity - In Progress
+
+- [How to add an new entity - In Progress](#how-to-add-an-new-entity---in-progress)
+  - [Add a NavigationRegion3D](#add-a-navigationregion3d)
+  - [Add the entity](#add-the-entity)
+    - [Create the node](#create-the-node)
+    - [Add node to your entity](#add-node-to-your-entity)
+    - [Add the entity into your map](#add-the-entity-into-your-map)
+    - [Add a script to your entity](#add-a-script-to-your-entity)
+    - [Add caractéristic to your entity](#add-caractéristic-to-your-entity)
+      - [How to choose your behavior](#how-to-choose-your-behavior)
+      - [How to select caracteristics](#how-to-select-caracteristics)
+        - [For the camp behavior in passive mode](#for-the-camp-behavior-in-passive-mode)
+        - [For the following path behavior in passive mode](#for-the-following-path-behavior-in-passive-mode)
+        - [For the aggressive mode](#for-the-aggressive-mode)
+
+
+
+## Add a NavigationRegion3D
+
+First of all, you need to have a NavigationRegion3D in your main Node.  
+To do this, check if all of the element of your map are a son of a Node NavigationRegion3D.
+
+******
+
+After that, you have to precalculate this area. To do this, you have to click on the button here :
+
+******
+
+Well done, you have now a NavigationRegion3D for your new entity !!!
+
+
+## Add the entity
+
+### Create the node
+
+Now, we will see how to create your entity. The first step is to create a new scene in your folder. For this example, I have created a new entity called "Tuto" in my folder **Entities->Creature->Scenes** but it doesn't matter.
+
+*****
+
+Your new node need to inherit from the node CharacterBody3D.
+
+*****
+
+### Add node to your entity
+
+You have now your new entity but it doesn't have anything. You need to add to her some node, child of your CharacterBody3D.  
+
+The first node to implement is a MeshInstance3D to see your entity (see the documentation "how to add a sprite" for a better visual). 
+
+*****
+
+Choose a shape for your entity, Capsule3D for example.
+
+*****
+
+The next thing to implement is a CollisionShape3D, else your entity doesn't have collision and goes through the floor.
+
+*****
+
+Well done, you have now your entity ...
+
+### Add the entity into your map
+
+... but if you launch your game, you will not see your entity. You need to add it into your map. To do this, I recommend you to create a Node3D, son of your map's node, and called "Entity" to tidy all of your entity here.
+
+Next, drag and drop your entity's scene from your file explorer into your node "Entity".
+
+
+Now, you should see your entity on your map.
+
+
+You can place now your entity directly in the viewport at its spawnpoint.
+
+
+### Add a script to your entity
+
+You have now a entity on your map but it doesn't do anyhing. You have to implement a script to do this.
+
+The first step is to create a new script in your folder. I recommand you to called your script by the same name of your entity. For this example, I have created a new script called "Tuto" in my folder **Entities->Creature->Script**.
+
+Then, copy and paste this script into your new file : 
+
+```gdscript
+class_name Tuto
+
+extends Creature
+
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	super._ready()
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta: float) -> void:
+	super._process(delta)
+	
+```
+
+Then, you have to drag and drop your script from your file selector to your "CharacterBody3D" node.
+
+
+### Add caractéristic to your entity
+
+Now, you have to choose the behavior of your entity.
+
+#### How to choose your behavior
+
+All of the entity have 2 modes, the passive mode and the aggressive mode. 
+
+The passive mode is when the entity hasn't detected the player and you can choose between 3 behaviors.
+
+The aggressive mode is when the entity has detected the player and you can choose between 5 behaviors.
+
+You must also choose how your entity can detect player.
+
+#### How to select caracteristics
+
+On the left side bar, you have a tab called **Entity->Behavior->Choose Behavior**. 
+
+Here, you have 3 drop down menu : 
+- **P Mode** for the passive mode
+- **A Mode** for the aggressive mode
+- **T Mode** for the way to pass to aggressive mode
+
+Next, you have several possibilities :
+
+##### For the camp behavior in passive mode
+
+Open the tab **Camp passive mode** and complete the field for the radius.
+
+##### For the following path behavior in passive mode
+
+Open the tab **Following path passive mode** and complete **List of Position** with all the position the entity have to visit in order. 
+
+Then, if you want your entity to make a loop into this position, set **Reverse** to 0 else, if you want your entity to travel through position back and forth, set **Reverse** to 1.
+
+##### For the aggressive mode
+
+Here, you have 3 distance to set :
+- **Cac Distance** for the distance from which the entity will go on the player
+- **Dist Distance** for the distance at which the entity want to be to shoot player
+- **Stop Feeling Distance** for the distance at which the entity will stop targeting player
