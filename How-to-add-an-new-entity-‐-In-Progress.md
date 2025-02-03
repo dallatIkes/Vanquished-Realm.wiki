@@ -21,7 +21,8 @@
 First of all, you need to have a NavigationRegion3D in your main Node.  
 To do this, check if all of the element of your map are a son of a Node NavigationRegion3D.
 
-******
+![image1](https://github.com/user-attachments/assets/23d5613e-e3f0-4aef-846e-8d693b90a77a)
+
 
 After that, you have to precalculate this area. To do this, you have to click on the button here :
 
