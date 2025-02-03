@@ -5,6 +5,7 @@
 - [[How to create a UI|https://github.com/dallatIkes/projetGL/wiki/How-to-create-an-interactive-UI]]
 - [[How to create and use a GridMap|https://github.com/dallatIkes/projetGL/wiki/How-to-create-and-use-a-GridMap]]
 - [[How to create an entity|https://github.com/dallatIkes/projetGL/wiki/How-to-add-an-entity]]
+- [[how to add a climbable wall|https://github.com/dallatIkes/projetGL/wiki/How-to-add-a-climbable-wall]]
 
 ---
 
