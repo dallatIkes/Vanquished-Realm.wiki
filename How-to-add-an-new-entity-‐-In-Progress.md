@@ -77,7 +77,7 @@ Well done, you have now your entity ...
 
 Next, drag and drop your entity's scene from your file explorer into your node "Entity".
 
-![Capture d’écran du 2025-02-03 23-40-18](https://github.com/user-attachments/assets/f5ed1ed9-ca0e-487a-a2ff-eafaafb83ae4)
+![image11](https://github.com/user-attachments/assets/f776a661-becc-4a55-9e06-c01ff6b9d756)
 
 Now, you should see your entity on your map.
 
