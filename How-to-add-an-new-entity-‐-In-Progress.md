@@ -7,9 +7,9 @@
     - [Add node to your entity](#add-node-to-your-entity)
     - [Add the entity into your map](#add-the-entity-into-your-map)
     - [Add a script to your entity](#add-a-script-to-your-entity)
-    - [Add caractéristic to your entity](#add-caractéristic-to-your-entity)
+    - [Add characteristic to your entity](#add-characteristic-to-your-entity)
       - [How to choose your behavior](#how-to-choose-your-behavior)
-      - [How to select caracteristics](#how-to-select-caracteristics)
+      - [How to select characteristics](#how-to-select-characteristics)
         - [For the camp behavior in passive mode](#for-the-camp-behavior-in-passive-mode)
         - [For the following path behavior in passive mode](#for-the-following-path-behavior-in-passive-mode)
         - [For the aggressive mode](#for-the-aggressive-mode)
@@ -63,7 +63,7 @@ Then,add a square shape to your collision shape :
 
 ![image8](https://github.com/user-attachments/assets/6c110804-3cc2-4b9a-806f-c97da9b78239)
 
-You need to modify the size of your collison box ((1,2,1) for a basic mesh) :
+You need to modify the size of your collision box ((1,2,1) for a basic mesh) :
 
 ![image9](https://github.com/user-attachments/assets/6508aeba-134e-4774-889c-6b12918d55a4)
 
@@ -87,9 +87,9 @@ You can place now your entity directly in the viewport at its spawnpoint.
 
 ### Add a script to your entity
 
-You have now a entity on your map but it doesn't do anyhing. You have to implement a script to do this.
+You have now a entity on your map but it doesn't do anything. You have to implement a script to do this.
 
-The first step is to create a new script in your folder. I recommand you to called your script by the same name of your entity. For this example, I have created a new script called **Tuto** in my folder **Entities->Creature->Script**.
+The first step is to create a new script in your folder. I recommend you to called your script by the same name of your entity. For this example, I have created a new script called **Tuto** in my folder **Entities->Creature->Script**.
 
 ![image13](https://github.com/user-attachments/assets/67085155-9169-4a7a-80a9-43ce92df8dbe)
 
@@ -114,7 +114,7 @@ Then, you have to drag and drop your script from your file selector to your "Cha
 
 *****
 
-### Add caractéristic to your entity
+### Add characteristic to your entity
 
 Now, you have to choose the behavior of your entity.
 
@@ -128,7 +128,7 @@ The aggressive mode is when the entity has detected the player and you can choos
 
 You must also choose how your entity can detect player.
 
-#### How to select caracteristics
+#### How to select characteristics
 
 On the left side bar, you have a tab called **Entity->Behavior->Choose Behavior**. 
 
