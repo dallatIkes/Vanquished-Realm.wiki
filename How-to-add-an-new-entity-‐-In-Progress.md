@@ -112,6 +112,7 @@ func _process(delta: float) -> void:
 
 Then, you have to drag and drop your script from your file selector to your "CharacterBody3D" node.
 
+*****
 
 ### Add caractéristic to your entity
 
@@ -131,6 +132,8 @@ You must also choose how your entity can detect player.
 
 On the left side bar, you have a tab called **Entity->Behavior->Choose Behavior**. 
 
+*****
+
 Here, you have 3 drop down menu : 
 - **P Mode** for the passive mode
 - **A Mode** for the aggressive mode
@@ -142,11 +145,15 @@ Next, you have several possibilities :
 
 Open the tab **Camp passive mode** and complete the field for the radius.
 
+*****
+
 ##### For the following path behavior in passive mode
 
-Open the tab **Following path passive mode** and complete **List of Position** with all the position the entity have to visit in order. 
+Open the tab **Following path passive mode** and complete **List of Position** with all the position the entity have to visit in order.
 
 Then, if you want your entity to make a loop into this position, set **Reverse** to 0 else, if you want your entity to travel through position back and forth, set **Reverse** to 1.
+
+*****
 
 ##### For the aggressive mode
 
@@ -154,3 +161,5 @@ Here, you have 3 distance to set :
 - **Cac Distance** for the distance from which the entity will go on the player
 - **Dist Distance** for the distance at which the entity want to be to shoot player
 - **Stop Feeling Distance** for the distance at which the entity will stop targeting player
+
+*****
