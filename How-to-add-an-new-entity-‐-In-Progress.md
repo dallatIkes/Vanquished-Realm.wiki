@@ -89,7 +89,9 @@ You can place now your entity directly in the viewport at its spawnpoint.
 
 You have now a entity on your map but it doesn't do anyhing. You have to implement a script to do this.
 
-The first step is to create a new script in your folder. I recommand you to called your script by the same name of your entity. For this example, I have created a new script called "Tuto" in my folder **Entities->Creature->Script**.
+The first step is to create a new script in your folder. I recommand you to called your script by the same name of your entity. For this example, I have created a new script called **Tuto** in my folder **Entities->Creature->Script**.
+
+![image13](https://github.com/user-attachments/assets/67085155-9169-4a7a-80a9-43ce92df8dbe)
 
 Then, copy and paste this script into your new file : 
 
