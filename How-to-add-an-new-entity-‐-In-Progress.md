@@ -67,6 +67,10 @@ You need to modify the size of your collision box ((1,2,1) for a basic mesh) :
 
 ![image9](https://github.com/user-attachments/assets/6508aeba-134e-4774-889c-6b12918d55a4)
 
+The last node that you need to add is a node NavigationAgent3D.
+
+![image9-5](https://github.com/user-attachments/assets/95a6b71a-ff57-43d6-9d13-8dab5fa32d5e)
+
 Well done, you have now your entity ...
 
 ### Add the entity into your map
