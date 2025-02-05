@@ -132,7 +132,7 @@ You must also choose how your entity can detect player.
 
 On the left side bar, you have a tab called **Entity->Behavior->Choose Behavior**. 
 
-*****
+![image14](https://github.com/user-attachments/assets/7e42ad72-101f-4f97-a7ea-5ca0df31c13c)
 
 Here, you have 3 drop down menu : 
 - **P Mode** for the passive mode
