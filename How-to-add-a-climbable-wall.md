@@ -20,3 +20,4 @@ You will find the scene 'climbable.tscn' in 'res://addons/godot-xr-tools/objects
 
 ![img4](https://github.com/user-attachments/assets/30886ff8-d60e-4d10-870e-7cd80c44cbeb)
 
+Once the scene is open, you can add a MeshInstance3D as a child of your 
