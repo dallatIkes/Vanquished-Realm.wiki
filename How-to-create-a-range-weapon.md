@@ -1,4 +1,4 @@
-## # Here you'll learn how to create a fireball 🔥🎱
+## Here you'll learn how to create a fireball 🔥🎱
 _** The appaerance**_
 A fireball is basically a **RigidBody3d** where we added an **appearence** and a **collision shape**.
 
