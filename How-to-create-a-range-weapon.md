@@ -1,5 +1,5 @@
 ## # Here you'll learn how to create a fireball 🔥🎱
-
+_** The appaerance**_
 A fireball is basically a **RigidBody3d** where we added an **appearence** and a **collision shape**.
 
 Follow the next steps : 
@@ -32,5 +32,9 @@ After go to emission, enabled it, and choose an warm color.
 
 
 Now the fireball exists with the right color 😎 . 
+Of course sometimes you'll need to change the size, that's why you should go on the MeshInstance3D, and modify you're radius and height.
+
+
+If you want to attach a script to the ball which recreates the operation of a fireball, you should follow those principles : 
 
 
