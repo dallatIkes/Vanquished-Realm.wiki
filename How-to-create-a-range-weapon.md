@@ -1,5 +1,5 @@
 ## Here you'll learn how to create a fireball 🔥🎱
-_** The appaerance**_
+**The appaerance**
 A fireball is basically a **RigidBody3d** where we added an **appearence** and a **collision shape**.
 
 Follow the next steps : 
