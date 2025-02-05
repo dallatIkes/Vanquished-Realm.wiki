@@ -54,7 +54,7 @@ To simplify debugging, we have implemented a **debug menu** that displays select
 
 ## Contents
 - [How It Works](#-how-it-works)
-- [How to Use](#how-to-use) 
+- [How To Use](#how-to-use) 
 
 ## 🤔 How It Works
 
@@ -118,7 +118,7 @@ func _process(delta: float) -> void:
 
 ---
 
-## How to Use
+## How To Use
 
 To display values in the debug menu, simply call the `update_content` method, as shown in this example:
 
