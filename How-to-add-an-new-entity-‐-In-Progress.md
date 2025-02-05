@@ -145,7 +145,7 @@ Next, you have several possibilities :
 
 Open the tab **Camp passive mode** and complete the field for the radius.
 
-*****
+![image15](https://github.com/user-attachments/assets/423ff866-725d-4316-95c7-45f444308edb)
 
 ##### For the following path behavior in passive mode
 
@@ -153,7 +153,7 @@ Open the tab **Following path passive mode** and complete **List of Position** w
 
 Then, if you want your entity to make a loop into this position, set **Reverse** to 0 else, if you want your entity to travel through position back and forth, set **Reverse** to 1.
 
-*****
+![image16](https://github.com/user-attachments/assets/d6d6e2e1-316f-4ff6-a416-45cd1b12720e)
 
 ##### For the aggressive mode
 
@@ -162,4 +162,4 @@ Here, you have 3 distance to set :
 - **Dist Distance** for the distance at which the entity want to be to shoot player
 - **Stop Feeling Distance** for the distance at which the entity will stop targeting player
 
-*****
+![image17](https://github.com/user-attachments/assets/8f75fbe8-2acc-4fce-a5fc-21c080e8049c)
