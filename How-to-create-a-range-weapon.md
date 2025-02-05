@@ -25,7 +25,8 @@ Click on the MeshInstance3D, then go in the inspector. Then click on materials a
 <img width="1704" alt="Capture d’écran 2025-02-05 à 09 10 44" src="https://github.com/user-attachments/assets/c661a199-f936-46d2-bc2f-9edb8bf01ef2" />
 
 
-After go to emission, enabled it, and choose an warm color. 
+After go to albedo, enabled it, and choose an warm color. 
+Then go to Emmission, that part change the reflected color. 
 
 <img width="363" alt="Capture d’écran 2025-02-05 à 09 13 15" src="https://github.com/user-attachments/assets/23357c34-3bc2-4fb4-82df-aeb51d6cfbbd" />
 
@@ -37,4 +38,11 @@ Of course sometimes you'll need to change the size, that's why you should go on 
 
 If you want to attach a script to the ball which recreates the operation of a fireball, you should follow those principles : 
 
+1. Detect when the right button is clicked.
+2. Then instantiate the scene of your fireball. It's better if the fireball colission is disabled. 
+3. At the begining the fireball mode is set to 0. With this the fireball follows the left hand's position. 
+4. Detect when the button is released. 
+5. The fireball now take the hands velocity and no longer follows the left hand. The mode is set to 1. Don't forget to enabled the collision.
 
+
+Please follow the links when it is possible, or search the corresponding code in the bole.gd
