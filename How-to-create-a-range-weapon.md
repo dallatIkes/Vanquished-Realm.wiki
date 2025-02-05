@@ -38,10 +38,11 @@ Of course sometimes you'll need to change the size, that's why you should go on 
 
 If you want to attach a script to the ball which recreates the operation of a fireball, you should follow those principles : 
 
-1. [Detect when the right button is clicked.](https://github.com/dallatIkes/projetGL/wiki/Detect-when-a-button-is-clicked)
+1. [Detect when the right button is clicked.](https://github.com/dallatIkes/projetGL/wiki/Detect-when-a-button-is-clicked) 
+or (https://github.com/dallatIkes/projetGL/wiki/Developper's-Tips)
 2. Then instantiate the scene of your fireball. It's better if the fireball colission is disabled. 
 3. At the begining the fireball mode is set to 0. With this the fireball follows the left hand's position. 
-4. Detect when the button is released. 
+4. [Detect when the button is released](https://github.com/dallatIkes/projetGL/wiki/Detect-when-a-button-is-released). 
 5. The fireball now take the hands velocity and no longer follows the left hand. The mode is set to 1. Don't forget to enabled the collision.
 
 
