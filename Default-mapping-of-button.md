@@ -2,15 +2,15 @@
 
 Here, you can find the mapping for each buttons.
 
-| Button | Control | 
-|-        |-         |
-|        |         |
-|        |         |
-|        |         |
-|        |         |
-|        |         |
-|        |         |
-|        |         |
-|        |         |
-|        |         |
-|        |         |
+| Button    | Control | 
+|-          |-        |
+| a         | open spell menu        |
+| b         |         |
+| x         | launch spell / poen menu debug        |
+| y         | open inventory        |
+| r_menu    |         |
+| l_menu    |         |
+| r_bumper  |         |
+| r_trigger |         |
+| l_bumper  |         |
+| r_bumper  |         |
