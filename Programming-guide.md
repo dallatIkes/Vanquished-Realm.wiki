@@ -6,6 +6,7 @@
 - [[How to create and use a GridMap|https://github.com/dallatIkes/projetGL/wiki/How-to-create-and-use-a-GridMap]]
 - [[How to create an entity|https://github.com/dallatIkes/projetGL/wiki/How-to-add-an-entity]]
 - [[How to add a climbable wall|https://github.com/dallatIkes/projetGL/wiki/How-to-add-a-climbable-wall]]
+- [[How to use the lever|https://github.com/dallatIkes/projetGL/wiki/How-to-use-a-lever]]
 
 ---
 
