@@ -6,7 +6,7 @@ Here, you can find the mapping for each buttons.
 |-          |-        |
 | a         | open spell menu        |
 | b         |         |
-| x         | launch spell / poen menu debug        |
+| x         | launch spell / open menu debug        |
 | y         | open inventory        |
 | r_menu    |         |
 | l_menu    |         |
