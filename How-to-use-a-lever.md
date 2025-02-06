@@ -15,3 +15,5 @@ Double click on the signal you're interested in (either *down_position*, *neutra
 
 You can now edit the object's script to code whatever you may need in this function.
 ![Lever_3](https://github.com/user-attachments/assets/2af812ee-16e6-42f7-a6a9-68e18b56932b)
+
+The "Lever" argument contains the node that emitted the signal, in case you need to access its properties.
