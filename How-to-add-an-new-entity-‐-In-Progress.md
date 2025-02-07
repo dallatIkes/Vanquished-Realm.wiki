@@ -1,169 +1,209 @@
 # How to add an new entity - In Progress
 
-- [How to add an new entity - In Progress](#how-to-add-an-new-entity---in-progress)
+- [How Entities Work](#-how-entities-work)
   - [Add a NavigationRegion3D](#add-a-navigationregion3d)
-  - [Add the entity](#add-the-entity)
-    - [Create the node](#create-the-node)
-    - [Add node to your entity](#add-node-to-your-entity)
-    - [Add the entity into your map](#add-the-entity-into-your-map)
-    - [Add a script to your entity](#add-a-script-to-your-entity)
-    - [Add characteristic to your entity](#add-characteristic-to-your-entity)
-      - [How to choose your behavior](#how-to-choose-your-behavior)
-      - [How to select characteristics](#how-to-select-characteristics)
-        - [For the camp behavior in passive mode](#for-the-camp-behavior-in-passive-mode)
-        - [For the following path behavior in passive mode](#for-the-following-path-behavior-in-passive-mode)
-        - [For the aggressive mode](#for-the-aggressive-mode)
+  - [Add characteristic to your entity](#add-characteristic-to-your-entity)
+    - [How to choose your behavior](#how-to-choose-your-behavior)
+    - [How to select characteristics](#how-to-select-characteristics)
+      - [For the camp behavior in passive mode](#for-the-camp-behavior-in-passive-mode)
+      - [For the following path behavior in passive mode](#for-the-following-path-behavior-in-passive-mode)
+      - [For the aggressive mode](#for-the-aggressive-mode)
 
 
 
-## Add a NavigationRegion3D
+# 🛠️ How Entities Work  
 
-First of all, you need to have a NavigationRegion3D in your main node.  
-To do this, check if all the elements of your map are childs of a NavigationRegion3D node.
+In our project, we've simplified the process of adding a new entity by creating a **generic entity scene**! 🎉  
 
-![image1](https://github.com/user-attachments/assets/23d5613e-e3f0-4aef-846e-8d693b90a77a)
+Now, all you need to do is **instantiate** this scene and tweak its properties directly in the **Inspector** using exported values. However, if you ever need to **modify** how entities work under the hood, this guide will walk you through the manual process.  
 
+---
 
-After that, you have to precalculate this area. To do this, you have to click on the NavigationRegion3D, then click on the button here :
+## 🤔 How It Works?  
 
-![image2](https://github.com/user-attachments/assets/ffa6e633-ff6c-450c-8459-7b34c0693750)
+Each entity is a **CharacterBody3D** with specific components to make it visible, interactable, and functional in the game. Here's the breakdown of how it's built:  
 
-Well done, you now have a NavigationRegion3D for your new entity !!!
+### 1️⃣ Creating the Base Entity  
 
+Start by creating a new scene for your entity in your folder (e.g., `Entities/Creature/Scenes`).  
 
-## Add the entity
+![Create Scene](https://github.com/user-attachments/assets/35d1644b-64b6-45bf-ae04-57efd6e5dcc6)  
 
-### Create the node
+Your entity should **inherit from CharacterBody3D**:  
 
-Now, we will see how to create your entity. The first step is to create a new scene in your folder. For this example, I have created a new entity called "Tuto" in my folder **Entities->Creature->Scenes** but it doesn't matter.
+![CharacterBody3D](https://github.com/user-attachments/assets/1b0ce5b3-29c7-4669-a5e8-f96d64b33d54)  
 
-![image3](https://github.com/user-attachments/assets/35d1644b-64b6-45bf-ae04-57efd6e5dcc6)
+---
 
-Your new node needs to inherit from CharacterBody3D.
+### 2️⃣ Adding Necessary Nodes  
 
-![image4](https://github.com/user-attachments/assets/1b0ce5b3-29c7-4669-a5e8-f96d64b33d54)
+Now that we have a base entity, let's add some key components:  
 
-### Add node to your entity
+#### 🖼️ 3D Mesh  
+To **see** the entity in-game, add a **MeshInstance3D** (you can check the "How to Add a Sprite" guide for more details).  
 
-You now have your new entity but it doesn't have anything. You need to gice it a mesh and a collision.  
+![MeshInstance3D](https://github.com/user-attachments/assets/f3bf0442-db10-4bea-96d7-612e633cd8c3)  
 
-The first node to implement is a MeshInstance3D to see your entity (see the documentation "how to add a sprite" for better visuals). 
+Then, pick a shape for your entity, like a **Capsule3D**:  
 
-![image5](https://github.com/user-attachments/assets/f3bf0442-db10-4bea-96d7-612e633cd8c3)
+![Capsule3D](https://github.com/user-attachments/assets/1b4a501f-5cc8-4163-a598-5c86a9608534)  
 
-Choose a shape for your entity, Capsule3D for example.
+#### 🛑 Collision Shape  
+Without a **CollisionShape3D**, your entity will fall through the floor!  
 
-![image6](https://github.com/user-attachments/assets/1b4a501f-5cc8-4163-a598-5c86a9608534)
+![CollisionShape3D](https://github.com/user-attachments/assets/db9ba28b-6e05-4bef-ab60-03dc28ced6df)  
 
-The next thing to implement is a CollisionShape3D, or else your entity won't have any collision and will go through the floor.
+Assign a **Box Shape** to it:  
 
-![image7](https://github.com/user-attachments/assets/db9ba28b-6e05-4bef-ab60-03dc28ced6df)
+![Box Shape](https://github.com/user-attachments/assets/6c110804-3cc2-4b9a-806f-c97da9b78239)  
 
-Then, add a square shape to your collision shape :
+Adjust its size (e.g., `(1,2,1)` for a basic mesh):  
 
-![image8](https://github.com/user-attachments/assets/6c110804-3cc2-4b9a-806f-c97da9b78239)
+![Resize](https://github.com/user-attachments/assets/6508aeba-134e-4774-889c-6b12918d55a4)  
 
-You need to modify the size of your collision box ((1,2,1) for a basic mesh) :
+#### 🗺️ Navigation Agent  
+Finally, add a **NavigationAgent3D** to allow movement in the game world.  
 
-![image9](https://github.com/user-attachments/assets/6508aeba-134e-4774-889c-6b12918d55a4)
+![NavigationAgent3D](https://github.com/user-attachments/assets/95a6b71a-ff57-43d6-9d13-8dab5fa32d5e)  
 
-The last node you need is a NavigationAgent3D.
+🚀 **At this point, your entity is ready! But it won’t appear in the game just yet...**  
 
-![image9-5](https://github.com/user-attachments/assets/95a6b71a-ff57-43d6-9d13-8dab5fa32d5e)
+---
 
-Well done, you now have your entity ready...
+## 🗺️ Adding the Entity to the Map  
 
-### Add the entity into your map
+To make the entity appear in the game, we need to add it to the world:  
 
-... but if you launch your game, you will not see your entity. You need to add it into your map. To do this, I recommend you create a Node3D called "Entity", as a child of your map's node, to hold all of your entities.
+### 1️⃣ Organizing Your Entities  
+It's best practice to create an **"Entity" node** inside your map's scene to store all entities.  
 
-![image10](https://github.com/user-attachments/assets/2dc24468-68f1-4bf4-9b5a-f9c6fa374bf7)
+![Entity Node](https://github.com/user-attachments/assets/2dc24468-68f1-4bf4-9b5a-f9c6fa374bf7)  
 
-Next, drag and drop your entity's scene from your file explorer into your node "Entity".
+### 2️⃣ Placing the Entity  
+Drag and drop your entity's scene from the **File Explorer** into the **Entity Node**.  
 
-![image11](https://github.com/user-attachments/assets/f776a661-becc-4a55-9e06-c01ff6b9d756)
+![Drag & Drop](https://github.com/user-attachments/assets/f776a661-becc-4a55-9e06-c01ff6b9d756)  
 
-Now, you should see your entity on your map.
+Now, you should see your entity on the map! 🥳  
 
-![image12](https://github.com/user-attachments/assets/40b3a7d2-eedf-4a4d-a8af-a29c4b890d55)
+![Entity In-Game](https://github.com/user-attachments/assets/40b3a7d2-eedf-4a4d-a8af-a29c4b890d55)  
 
-You can now place your entity directly in the viewport at its spawnpoint.
+You can now move it around in the **Viewport** to set its spawn location.  
 
-### Add a script to your entity
+---
 
-You now have a entity on your map but it doesn't do anything. You have to implement a script to do this.
+## 🧠 Adding a Script to Your Entity  
 
-The first step is to create a new script in your folder. I recommend to name this script with the same name as your entity. For this example, I have created a new script called **Tuto** in my folder **Entities->Creature->Script**.
+Right now, your entity **does nothing**—let’s give it some behavior!  
 
-![image13](https://github.com/user-attachments/assets/67085155-9169-4a7a-80a9-43ce92df8dbe)
+### 1️⃣ Creating the Script  
+Create a new script in your **Entities/Creature/Script** folder. Name it after your entity (e.g., `Tuto.gd`).  
 
-Then, copy and paste this script into your new file : 
+![Create Script](https://github.com/user-attachments/assets/67085155-9169-4a7a-80a9-43ce92df8dbe)  
+
+### 2️⃣ Writing the Script  
+Copy and paste the following **base script**:  
 
 ```gdscript
 class_name Tuto
-
 extends Creature
 
-# Called when the node enters the scene tree for the first time.
+# Called when the node enters the scene tree
 func _ready() -> void:
-	super._ready()
+    super._ready()
 
-# Called every frame. 'delta' is the elapsed time since the previous frame.
+# Called every frame
 func _process(delta: float) -> void:
-	super._process(delta)
-	
+    super._process(delta)
 ```
 
-Then, you have to drag and drop your script from your file selector to your "CharacterBody3D" node.
-
 *****
+# 👾 How to Add an Entity to Your Scene  
 
-### Add characteristic to your entity
+This guide walks you through the process of adding an entity to your level in a few simple steps! 🚀  
 
-Now, you have to choose the behavior of your entity.
+---
 
-#### How to choose your behavior
+## 🗺️ Adding a NavigationRegion3D  
 
-All entities have 2 modes, passive and aggressive. 
+Before adding an entity, you need to make sure that your scene includes a **NavigationRegion3D** so that entities can move properly.  
 
-The passive mode is for when the entity hasn't detected the player yet and you can choose between [3 behaviors](https://github.com/dallatIkes/projetGL/wiki/Passive-Behavior-and-Movement-Catalogue-of-an-Entity).
+### 1️⃣ Check the Scene Hierarchy  
+Ensure that all elements of your map are **children** of a **NavigationRegion3D** node:  
 
-The aggressive mode is for when the entity has detected the player and you can choose between [5 behaviors](https://github.com/dallatIkes/projetGL/wiki/Aggressive-Behavior-and-Movement-Catalogue-of-an-Entity).
+![NavigationRegion3D](https://github.com/user-attachments/assets/23d5613e-e3f0-4aef-846e-8d693b90a77a)  
 
-You must also choose how your entity can detect the player.
+### 2️⃣ Precalculate the Navigation Area  
+Select the **NavigationRegion3D** node and click on the **precalculate** button:  
 
-#### How to select characteristics
+![Precalculate](https://github.com/user-attachments/assets/ffa6e633-ff6c-450c-8459-7b34c0693750)  
 
-On the left side bar, you have a tab called **Entity->Behavior->Choose Behavior**. 
+🎉 **Great job!** Your new entity can now navigate within this area.  
 
-![image14](https://github.com/user-attachments/assets/7e42ad72-101f-4f97-a7ea-5ca0df31c13c)
+---
 
-Here, there are 3 dropdown menus : 
-- **P Mode** for the passive mode
-- **A Mode** for the aggressive mode
-- **T Mode** for the way to pass to aggressive mode
+## 🏗️ Adding the Entity  
 
-Next, there are several possibilities :
+As mentioned before, the setup has already been done in the **generic entity scene**, which you can find in the following directory:  
+📂 `Entities/Creature/Scenes/`  
 
-##### For the camp behavior in passive mode
+To add an entity to your level, simply drag and drop the entity scene into your level scene as described [here](#2%EF%B8%8F⃣-placing-the-entity).  
 
-Open the tab **Camp passive mode** and complete the field for the radius.
+---
 
-![image15](https://github.com/user-attachments/assets/423ff866-725d-4316-95c7-45f444308edb)
+## ⚙️ Configuring the Entity’s Behavior  
 
-##### For the following path behavior in passive mode
+Now, you need to define how your entity behaves in the game.  
 
-Open the tab **Following path passive mode** and complete **List of Position** with all the positions the entity has to visit in order.
+### 🎭 Selecting the Behavior Mode  
 
-Then, if you want your entity to follow a loop, set **Reverse** to 0. Otherwise, if you want your entity to go back and forth, set **Reverse** to 1.
+Each entity has **two behavior modes**:  
+- **Passive Mode** (before detecting the player) → Choose from [3 behaviors](https://github.com/dallatIkes/projetGL/wiki/Passive-Behavior-and-Movement-Catalogue-of-an-Entity).  
+- **Aggressive Mode** (after detecting the player) → Choose from [5 behaviors](https://github.com/dallatIkes/projetGL/wiki/Aggressive-Behavior-and-Movement-Catalogue-of-an-Entity).  
 
-![image16](https://github.com/user-attachments/assets/d6d6e2e1-316f-4ff6-a416-45cd1b12720e)
+You also need to configure how the entity detects the player.  
 
-##### For the aggressive mode
+### 🔧 Setting Entity Characteristics  
 
-Here, there are 3 distances to set :
-- **Cac Distance** for the distance under which the entity attacks in melee
-- **Dist Distance** for the distance at which the entity wants shoot the player
-- **Stop Feeling Distance** for the distance at which the entity will stop targeting the player
+On the left sidebar, navigate to:  
+📌 **Entity → Behavior → Choose Behavior**  
 
-![image17](https://github.com/user-attachments/assets/8f75fbe8-2acc-4fce-a5fc-21c080e8049c)
+![Choose Behavior](https://github.com/user-attachments/assets/7e42ad72-101f-4f97-a7ea-5ca0df31c13c)  
+
+You will find **three dropdown menus**:  
+- **P Mode** → Passive mode behavior  
+- **A Mode** → Aggressive mode behavior  
+- **T Mode** → Transition mode (how the entity switches to aggression)  
+
+---
+
+## 🏕️ Configuring Passive Mode  
+
+### 🔵 Camp Behavior  
+Go to **Camp Passive Mode** and set the detection **radius**:  
+
+![Camp Mode](https://github.com/user-attachments/assets/423ff866-725d-4316-95c7-45f444308edb)  
+
+### 🛤️ Path-Following Behavior  
+Go to **Following Path Passive Mode** and define the **List of Positions** the entity will visit in order.  
+
+- If the entity should move in a **loop**, set **Reverse = 0**.  
+- If the entity should move **back and forth**, set **Reverse = 1**.  
+
+![Path Mode](https://github.com/user-attachments/assets/d6d6e2e1-316f-4ff6-a416-45cd1b12720e)  
+
+---
+
+## 🔥 Configuring Aggressive Mode  
+
+Set the following **distances** to fine-tune the entity's attack behavior:  
+- **Melee Distance** → The range for melee attacks.  
+- **Dist Distance** → The preferred range for ranged attacks.  
+- **Stop Feeling Distance** → The distance at which the entity stops chasing the player.  
+
+![Aggressive Mode](https://github.com/user-attachments/assets/8f75fbe8-2acc-4fce-a5fc-21c080e8049c)  
+
+---
+
+🎉 **That’s it!** Your entity is now set up and ready to interact with players! 🚀  
+
