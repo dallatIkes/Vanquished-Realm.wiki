@@ -1,4 +1,4 @@
-# How to add an new entity - In Progress
+# 👾 How to add a new entity
 
 - [How Entities Work](#-how-entities-work)
   - [Add a NavigationRegion3D](#add-a-navigationregion3d)
