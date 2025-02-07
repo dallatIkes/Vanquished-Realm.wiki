@@ -1,15 +1,37 @@
 # 👾 How to add a new entity
 
-- [How Entities Work](#-how-entities-work)
-  - [Add a NavigationRegion3D](#add-a-navigationregion3d)
-  - [Add characteristic to your entity](#add-characteristic-to-your-entity)
-    - [How to choose your behavior](#how-to-choose-your-behavior)
-    - [How to select characteristics](#how-to-select-characteristics)
-      - [For the camp behavior in passive mode](#for-the-camp-behavior-in-passive-mode)
-      - [For the following path behavior in passive mode](#for-the-following-path-behavior-in-passive-mode)
-      - [For the aggressive mode](#for-the-aggressive-mode)
+## 📖 Table of Contents  
 
+### 🛠️ How Entities Work  
+1. [Introduction](#%EF%B8%8F-how-entities-work-1)  
+2. [How It Works?](#-how-it-works)  
+   - [Creating the Base Entity](#1%EF%B8%8F⃣-creating-the-base-entity)  
+   - [Adding Necessary Nodes](#2%EF%B8%8F⃣-adding-necessary-nodes)  
+     - [3D Mesh](#%EF%B8%8F-3d-mesh)  
+     - [Collision Shape](#-collision-shape)  
+     - [Navigation Agent](#%EF%B8%8F-navigation-agent)  
+3. [Adding the Entity to the Map](#%EF%B8%8F-adding-the-entity-to-the-map)  
+   - [Organizing Your Entities](#1%EF%B8%8F⃣-organizing-your-entities)  
+   - [Placing the Entity](#2%EF%B8%8F⃣-placing-the-entity)  
+4. [Adding a Script to Your Entity](#-adding-a-script-to-your-entity)  
+   - [Creating the Script](#1%EF%B8%8F⃣-creating-the-script)  
+   - [Writing the Script](#2%EF%B8%8F⃣-writing-the-script)  
 
+### 👾 How to Add an Entity to Your Scene  
+5. [Introduction](#-how-to-add-an-entity-to-your-scene-1)
+6. [Adding a NavigationRegion3D](#%EF%B8%8F-adding-a-navigationregion3d)  
+   - [Check the Scene Hierarchy](#1%EF%B8%8F⃣-check-the-scene-hierarchy)  
+   - [Precalculate the Navigation Area](#2%EF%B8%8F⃣-precalculate-the-navigation-area)  
+7. [Adding the Entity](#%EF%B8%8F-adding-the-entity)  
+8. [Configuring the Entity’s Behavior](#%EF%B8%8F-configuring-the-entitys-behavior)  
+   - [Selecting the Behavior Mode](#-selecting-the-behavior-mode)  
+   - [Setting Entity Characteristics](#-setting-entity-characteristics)  
+9. [Configuring Passive Mode](#%EF%B8%8F-configuring-passive-mode)  
+   - [Camp Behavior](#-camp-behavior)  
+   - [Path-Following Behavior](#%EF%B8%8F-path-following-behavior)  
+10. [Configuring Aggressive Mode](#-configuring-aggressive-mode) 
+
+---
 
 # 🛠️ How Entities Work  
 
