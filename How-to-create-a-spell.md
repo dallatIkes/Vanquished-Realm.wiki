@@ -56,7 +56,8 @@ To make your fireball work properly, follow these key **script principles**:
 
 1️⃣ **[Detect when the button is clicked.](https://github.com/dallatIkes/projetGL/wiki/Detect-when-a-button-is-clicked)**  
 2️⃣ **Instantiate the fireball scene.**  
-   - Initially, **disable collision** to avoid unexpected interactions.  
+   - Initially, **disable collision** to avoid unexpected interactions.    
+
 3️⃣ **Set mode = 0** so the fireball **follows the left hand’s position**.  
 4️⃣ **[Detect when the button is released.](https://github.com/dallatIkes/projetGL/wiki/Detect-when-a-button-is-released)**  
 5️⃣ **Enable physics:**  
