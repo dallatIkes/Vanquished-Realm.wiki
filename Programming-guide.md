@@ -21,7 +21,7 @@ Happy coding! 💻✨
 ---
 
 ## ⚔️ Weapon Mechanics  
-- [🗡️ How to create a melee weapon](#) *(Link to be added)*  
-- [🏹 How to create a ranged weapon](#) *(Link to be added)*  
+- [[🗡️ How to create a melee weapon|]]  
+- [[🏹 How to create a ranged weapon|]]
 
 
