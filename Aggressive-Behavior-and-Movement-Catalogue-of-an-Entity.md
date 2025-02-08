@@ -1,34 +1,56 @@
-# Aggressive Behavior and Movement Catalogue of an Entity
+# 🏹 Aggressive Behavior and Movement Guide  
 
-- [Aggressive Behavior and Movement Catalogue of an Entity](#aggressive-behavior-and-movement-catalogue-of-an-entity)
-  - [When Are They Used?](#when-are-they-used)
-  - [Fleeing Behavior](#fleeing-behavior)
+## 📌 Table of Contents  
 
-## When Are They Used?
+- [🔄 When Does Aggressive Mode Activate?](#-when-does-aggressive-mode-activate)  
+- [🏃‍♂️ Fleeing Behavior](#%EF%B8%8F-fleeing-behavior)  
+- [🚫 Stationary Behavior](#-stationary-behavior)  
+- [⚔️ Melee Combat Behavior](#%EF%B8%8F-melee-combat-behavior)  
+- [🏹 Ranged Combat Behavior](#-ranged-combat-behavior)  
+- [🔄 Hybrid (Melee & Ranged) Behavior](#-hybrid-melee--ranged-behavior)  
 
-The aggressive mode is activated when the entity detects the player. There are multiple cases depending on the entity:
+---
 
-- When the player gets too close to the entity.
-- When the player interacts with the entity (e.g., dialogue).
-- When the player attacks the entity.
+# 🔄 When Does Aggressive Mode Activate?  
 
-Once the player performs an action associated with the entity, the entity switches to aggressive mode.
+An entity enters **aggressive mode** when it detects the player. This transition can happen under several conditions:  
 
-## Fleeing Behavior
+- The player gets too close.  
+- The player interacts with the entity (e.g., starts a dialogue).  
+- The player attacks the entity.  
 
-This is the least aggressive behavior within the aggressive mode. It applies to entities that are not truly aggressive. When in aggressive mode, the entity moves in the opposite direction of the player to avoid being killed.
+Once triggered, the entity will adopt one of the aggressive behaviors described below.  
 
-## Immobile Behavior
+---
 
-Like the fleeing behavior, this is not inherently aggressive. It suits non-player characters (NPCs) or guards that stop moving and look at the player during interactions.
-Melee (Close Combat) Behavior
+# 🏃‍♂️ Fleeing Behavior  
 
-This is likely the most commonly used aggressive behavior. Once in aggressive mode, the entity moves directly toward the player, avoiding obstacles, to engage in melee combat.
+This is the **least hostile** reaction in aggressive mode. Instead of attacking, the entity **moves away from the player**, attempting to escape and avoid danger. This behavior is common for creatures or NPCs that prefer to evade rather than fight.  
 
-## Ranged Behavior
+---
 
-This applies to entities that attack from a distance. Once aggressive, the entity moves toward the player but maintains a certain distance to attack. If the player gets too close, the entity will attempt to move away while maintaining a lower movement speed than its normal pace.
+# 🚫 Stationary Behavior  
 
-## Mixed Ranged and Melee Behavior
+Although part of aggressive mode, this behavior is **not inherently hostile**. The entity **stops moving and faces the player**, often used for NPCs, guards, or bosses during specific interactions or confrontations.  
 
-A combination of the previous two behaviors. Initially, the entity follows the ranged behavior. However, instead of retreating when the player gets too close, it switches to melee behavior and moves toward the player to attack.
+---
+
+# ⚔️ Melee Combat Behavior  
+
+A **direct combat approach**, where the entity aggressively **moves toward the player**, navigating around obstacles, and engages in close-range attacks. This is one of the most common aggressive behaviors found in enemies.  
+
+---
+
+# 🏹 Ranged Combat Behavior  
+
+Entities with this behavior prefer **attacking from a distance**. When aggressive mode activates, they **approach the player** but maintain a **safe distance** for ranged attacks. If the player gets too close, the entity will attempt to **back away**, but at a slightly slower pace than its normal movement.  
+
+---
+
+# 🔄 Hybrid (Melee & Ranged) Behavior  
+
+A **combination of melee and ranged combat**. Initially, the entity **behaves like a ranged attacker**, maintaining distance and striking from afar. However, instead of retreating when the player gets too close, it **switches to melee mode**, charging in for close-quarters combat.  
+
+---
+
+🎯 With these behaviors in place, entities can create **dynamic and strategic encounters**, adapting to the player's actions! 🚀  
