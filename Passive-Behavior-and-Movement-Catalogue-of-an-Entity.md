@@ -1,30 +1,42 @@
-# Passive Behavior and Movement Catalogue of an Entity
+# 📜 Passive Behavior and Movement Guide for Entities
+- [📌 When Is Passive Mode Active?](#-when-is-passive-mode-active)
+- [🛑 Stationary Behavior](#-stationary-behavior)
+- [🎯 Roaming Behavior](#-roaming-behavior)
+- [🛤️ Patrolling Behavior](#%EF%B8%8F-patrolling-behavior)
 
-- [Passive Behavior and Movement Catalogue of an Entity](#passive-behavior-and-movement-catalogue-of-an-entity)
-  - [When Are They Used?](#when-are-they-used)
-  - [Immobile Behavior](#immobile-behavior)
-  - [Camper Behavior](#camper-behavior)
-  - [Path Follower Behavior](#path-follower-behavior)
+---
 
+## 📌 When Is Passive Mode Active?
 
-## When Are They Used?
+Entities remain in **passive mode** as long as they have not detected the player. This mode applies in several situations:
 
-Passive mode is active when the entity has not detected the player. There are multiple cases depending on the entity:
+- The player enters the entity’s detection range.
+- The player interacts with the entity (e.g., initiating dialogue).
+- The player attacks or provokes the entity.
 
-- When the player gets too close to the entity.
-- When the player interacts with the entity (e.g., dialogue).
-- When the player attacks the entity.
+Unless the player triggers one of these conditions, the entity will continue following its passive behavior.
 
-As long as the player does not perform an action associated with the entity, the entity remains in passive mode.
+---
 
-## Immobile Behavior
+## 🛑 Stationary Behavior
 
-In this case, the entity does not move from its spawn point.
+In this mode, the entity remains fixed at its spawn location, **without moving** at all.
 
-## Camper Behavior
+---
 
-Entities can move but only within a certain radius of their spawn point. They perform random but coherent movements that keep them within that defined area.
+## 🎯 Roaming Behavior
 
-## Path Follower Behavior
+Entities assigned to this behavior can move freely but **only within a limited radius** of their spawn point. Their movements are random but remain within the designated boundary.
 
-This behavior is more of a routine, usually seen in NPCs or guards. The entity follows a predefined route, either forming a loop or continuously moving back and forth.
+---
+
+## 🛤️ Patrolling Behavior
+
+This behavior is commonly used for **NPCs or guards** that follow a predefined route. The entity follows a set path that can be configured to:
+
+- **Loop continuously** along the route.
+- **Move back and forth** between points in the path.
+
+---
+
+🎉 With these behaviors set up, your entities will feel more dynamic and interactive in the game world! 🚀
