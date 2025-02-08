@@ -1,102 +1,107 @@
-**Tools used** : Godot, Blender
+# 🛠️ Creating a Grid-Based 3D Level in Godot & Blender  
 
-[link to tutorial](https://www.youtube.com/playlist?list=PLda3VoSoc_TTp8Ng3C57spnNkOw3Hm_35) (videos 10 and 11 of the playlist)
+## 🚀 Tools Used  
+- **Godot** 🎮  
+- **Blender** 🏗️  
 
-## Content
-[Create 3D models on Blender](#part1)
+📺 **[Watch the Full Tutorial](https://www.youtube.com/playlist?list=PLda3VoSoc_TTp8Ng3C57spnNkOw3Hm_35) (Videos 10 & 11)**  
 
-[Import the Mesh Library into Godot](#part2)
+---
 
-[Using a GridMap](#part3)
+## 📌 Content  
+🔹 [Creating 3D Models in Blender](#part1)  
+🔹 [Importing the Mesh Library into Godot](#part2)  
+🔹 [Using a GridMap](#part3)  
 
-# Part 1 : Create 3D models on Blender <a name="part1"></a>
+---
 
-1. Create a Mesh for the texture, named “blockName”. Note that every block must be contained in a 2m x 2m x 2m cube, which will be converted into a 1x1x1 cube later in Godot.
-<img width="680" alt="Capture d’écran 2025-02-02 230308" src="https://github.com/user-attachments/assets/ae5b0434-1524-473b-ac98-b730d43fe259" />
+# 🎨 Part 1: Creating 3D Models in Blender <a name="part1"></a>  
 
-2. Create a Mesh for the hitbox (choose a simplified shape to ease collisions).
+1️⃣ **Create a Mesh for the texture** 🏗️, naming it **"blockName"**.  
+   - Each block **must fit within a 2m x 2m x 2m cube**, which will later scale to **1x1x1** in Godot.  
 
-3. ⚠️ **Very important step for a seamless transition to Godot**
+   ![Step 1](doc/createBlock1.png)  
 
-Name the hitbox as “blockName-colonly” (for collision only)
+2️⃣ **Create a Mesh for the Hitbox** 🔲  
+   - Use a simplified shape to optimize collision detection.  
 
-<img width="686" alt="Capture d’écran 2025-02-02 230342" src="https://github.com/user-attachments/assets/809c7221-4749-46e8-a75b-8c1f09b4204c" />
+3️⃣ **⚠️ Important: Naming Convention for Hitboxes!**  
+   - Name the hitbox as **"blockName-colonly"** (for collision only).  
+   - Assign it as a **child of the texture** (`Shift + Drag`).  
 
-then assign it as a child of the texture (Shift + drag).
+   ![Step 2](doc/createBlock2.png)  
 
-<img width="662" alt="Capture d’écran 2025-02-02 230424" src="https://github.com/user-attachments/assets/df72b9c5-2f11-409c-bded-0e0d46f88468" />
+4️⃣ **Make the Hitbox Invisible** 👀 (to edit the texture easily).  
 
-You can now turn the hitbox invisible to easily edit the texture.
+5️⃣ **Apply Materials & Textures** 🎨  
+   - (Check a dedicated Blender tutorial for details.)  
+   - ✅ **Optimize:** Scale down textures to reduce in-game loading times.  
 
-4. Create the material and texture for the block (Not detailing this step, check a dedicated Blender tutorial). Good practise : when importing texture files, you can scale them down to lower their loading time in-game.
+6️⃣ **Repeat Steps 1-5** 🔁 for every block.  
+   - Use **Blender’s grid** to maintain consistent spacing.  
 
-5. Repeat steps 1 to 4 for every block you want to add. Remember to use Blender's grid to keep a consistent spacing between blocks.
-<img width="668" alt="Capture d’écran 2025-02-02 230556" src="https://github.com/user-attachments/assets/0de37b8c-6018-4fdd-9a3d-6da5c4d030b2" />
+   ![Step 3](doc/createBlock3.png)  
 
-6. Delete the camera and light that are added automatically to a blender project.
+7️⃣ **Delete Unnecessary Elements** 🗑️  
+   - Remove **camera & lights** that are added by default in Blender.  
 
-7. Export the project into glTF 2.0 (.glb).
-<img width="665" alt="Capture d’écran 2025-02-02 230612" src="https://github.com/user-attachments/assets/92991b8b-8490-4268-b154-eb9c51f866de" />
+8️⃣ **Export the Model** 📤  
+   - Use **glTF 2.0 (.glb)** format.  
 
-# Part 2 : Import the Mesh Library into Godot <a name="part2"></a>
+   ![Export](doc/createBlock4.png)  
 
-1. Add a GridMap node
-<img width="667" alt="Capture d’écran 2025-02-02 232738" src="https://github.com/user-attachments/assets/a7e7dda2-f0fd-4f7a-ac96-0001504f9c83" />
+---
 
-2. Open the .glb file in Godot as a new inherited scene. If everything went well, CollisionShape3D nodes should have been created for hitboxes.
-<img width="677" alt="Capture d’écran 2025-02-02 232755" src="https://github.com/user-attachments/assets/4be633a4-e87d-443e-b543-8609a5a5dd96" />
+# 📦 Part 2: Importing the Mesh Library into Godot <a name="part2"></a>  
 
-3. Export it as a MeshLibrary.
-<img width="677" alt="Capture d’écran 2025-02-02 232807" src="https://github.com/user-attachments/assets/02269dfb-0570-466f-9fe0-c5202d4c7163" />
+1️⃣ **Add a `GridMap` node** 📏  
 
-4. Choose this new .tres file as the MeshLibrary for the GridMap node.
-<img width="676" alt="Capture d’écran 2025-02-02 232820" src="https://github.com/user-attachments/assets/aa7d5057-dc7e-4d29-858e-fa72d04f2311" />
+   ![GridMap](doc/importGridMap1.png)  
 
-# Part 3 : Using a GridMap <a name="part3"></a>
+2️⃣ **Open the `.glb` file in Godot**  
+   - **Create a new inherited scene.**  
+   - ✅ If everything went well, `CollisionShape3D` nodes should be **automatically created** for hitboxes.  
 
-If you are using a preexisting GridMap, here are the main shortcuts to know before using it :
+   ![Collision](doc/importGridMap2.png)  
 
-Left click to place a block, right click to delete (both can be held to draw)
+3️⃣ **Export it as a `MeshLibrary`** 📁  
 
-By default, blocks can only be placed at y=0 : use A / E to lower / raise the height at which they are placed.
+   ![Export MeshLibrary](doc/importGridMap3.png)  
 
-(Shift +) Q / S / D to rotate block along different axes (S is the most useful as it rotates along the y axis). Shift is used to rotate anti-clockwise. Z resets the rotation of the block.
+4️⃣ **Assign the `.tres` file as the `MeshLibrary`** for the `GridMap` node.  
 
-W / X / C to change the plane along which you build (useful to quickly create walls)
+   ![Assign MeshLibrary](doc/importGridMap4.png)  
 
-Shift + Right click to select an area, then :
-* ctrl + F to fill it with the selected block
-* ctrl + X / C to cut / copy the area
-* suppr to delete all blocks in the area
-* right click to cancel the selection
+---
 
+# 🗺️ Part 3: Using a GridMap <a name="part3"></a>  
 
+🔹 **Basic Controls:**  
+- 🖱 **Left Click** → Place a block.  
+- 🖱 **Right Click** → Delete a block (hold to erase quickly).  
 
+🔹 **Adjusting Block Height:**  
+- 🔼 **E** → Raise placement height.  
+- 🔽 **A** → Lower placement height.  
 
+🔹 **Rotating Blocks:**  
+- 🔄 **Q / S / D** → Rotate along different axes.  
+- 🔄 **Shift + Q/S/D** → Rotate counterclockwise.  
+- 🔄 **Z** → Reset rotation.  
 
+🔹 **Changing Build Planes:**  
+- 📏 **W / X / C** → Switch build plane (quickly create walls).  
 
+🔹 **Selection & Editing Shortcuts:**  
+- ✏️ **Shift + Right Click** → Select an area.  
+- 🎨 **Ctrl + F** → Fill selection with the selected block.  
+- ✂️ **Ctrl + X / C** → Cut / Copy selection.  
+- ❌ **Delete Key** → Remove all blocks in the selected area.  
+- ❌ **Right Click** → Cancel selection.  
 
+---
 
+## 🎯 Conclusion  
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Congratulations! 🎉 You now have a **fully functional GridMap system** using **Blender** and **Godot**! 🎮 Now go ahead and build your game world! 🏗️  
 
