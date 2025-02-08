@@ -1,13 +1,13 @@
-# About
+# About  
 
-This page is dedicated to general tips and tricks for working with the development tools used in our project.
+Welcome to the **Developer’s Tips & Tricks** page! 🎮💡 This is your go-to place for **quick and useful guides** on common tasks in our project. Need to **detect a button press**, **add an asset**, or **navigate the debug menu**? We've got you covered!  
 
-## Content
-- [How to Detect When a Button is Pressed](#how-to-detect-when-a-button-is-pressed)
-- [How to Create an Asset in Blender](#how-to-create-an-asset-in-blender)
-- [How to Add an Asset](#how-to-add-an-asset)
-- [How to Add a plugin in Godot](#how-to-add-a-plugin-in-godot)
-- [How to Use the Debug menu](#how-to-use-the-debug-menu)
+## Content  
+- [How to Detect When a Button is Pressed](#how-to-detect-when-a-button-is-pressed)  
+- [How to Create an Asset in Blender](#how-to-create-an-asset-in-blender)  
+- [How to Add an Asset](#how-to-add-an-asset)  
+- [How to Add a Plugin in Godot](#how-to-add-a-plugin-in-godot)  
+- [How to Use the Debug Menu](#how-to-use-the-debug-menu)  
 
 # How to detect when a button is pressed
 
