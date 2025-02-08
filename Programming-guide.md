@@ -7,9 +7,10 @@
 - [[How to create an entity|https://github.com/dallatIkes/projetGL/wiki/How-to-add-an-entity]]
 - [[How to add a climbable wall|https://github.com/dallatIkes/projetGL/wiki/How-to-add-a-climbable-wall]]
 - [[How to use a lever|https://github.com/dallatIkes/projetGL/wiki/How-to-use-a-lever]]
+- [[How to create a spell|https://github.com/dallatIkes/projetGL/wiki/How-to-create-a-spell]]
 
 ---
 
 - [[How to create a melee weapon|]]
 - [[How to create a range weapon|]]
-- [[How to create a spell|]]
+
