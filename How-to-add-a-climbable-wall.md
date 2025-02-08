@@ -1,23 +1,64 @@
-This page will teach you how to add climbing to your VR game in Godot. You will need scripts from the Open XR Tools extension in order to follow this guide.
+# 🧗‍♂️ Adding Climbing to Your VR Game in Godot  
 
-# Part 1 - Add the climb movement to the hands
-If you are making the first climbable surface of your game, it is likely that you didn't add a climb script to your hands yet. To do so, select the LeftHand and RightHand node.
+This guide will teach you how to implement **climbing mechanics** in **Godot VR** using the **OpenXR Tools** extension.  
 
-![img1](https://github.com/user-attachments/assets/59ec029f-1987-446e-8ac1-7459562477f8)
+## 📌 Requirements  
+✅ **Godot Engine** 🎮  
+✅ **OpenXR Tools Extension** 🔧  
 
-Then, instantiate a child scene (Ctrl + Shift + A, or click the link icon above) and add 'movement_climb.tscn'
+---
 
-![img2](https://github.com/user-attachments/assets/406b3faf-3437-41fc-8701-82745c402e80)
+# ✋ Part 1: Adding Climb Movement to the Hands  
 
-Once you've done that, your hands should allow you to climb. Now, you only need something to climb on...
+Before you can climb, you need to **add a climbing script to your hands**.  
 
-# Part 2 - Add climbable objects
-We will now make a climbing stone to our world. To do so, open 'Scene', then 'New Inherited Scene'.
+### 🛠️ Steps  
 
-![img3](https://github.com/user-attachments/assets/22029241-52c2-426e-b51b-51a01d11ddce)
+1️⃣ **Select the `LeftHand` and `RightHand` nodes** in your scene.  
 
-You will find the scene 'climbable.tscn' in 'res://addons/godot-xr-tools/objects'. Open this scene.
+   ![Select Hands](doc/vr_climb_1.png)  
 
-![img4](https://github.com/user-attachments/assets/30886ff8-d60e-4d10-870e-7cd80c44cbeb)
+2️⃣ **Instantiate a Child Scene**  
+   - Press **Ctrl + Shift + A**  
+   - OR Click the **link icon** above in the UI.  
 
-Once the scene is open, you can add a MeshInstance3D as a child of your 
+3️⃣ **Add `movement_climb.tscn`**  
+   - Locate the file and add it as a child scene.  
+
+   ![Add Climb Script](doc/vr_climb_2.png)  
+
+✅ **Once done, your hands should now support climbing!** Now, let’s add **climbable surfaces**.  
+
+---
+
+# 🪨 Part 2: Adding Climbable Objects  
+
+Now, we will add **climbing stones** to your world.  
+
+### 🛠️ Steps  
+
+1️⃣ **Open "Scene" → "New Inherited Scene"**  
+
+   ![New Scene](doc/vr_climb_3.png)  
+
+2️⃣ **Locate `climbable.tscn`**  
+   - Path: `res://addons/godot-xr-tools/objects/climbable.tscn`  
+   - Open this scene.  
+
+   ![Open Climbable Scene](doc/vr_climb_4.png)  
+
+3️⃣ **Once opened, add a `MeshInstance3D` as a child**  
+   - This will allow you to customize the shape of your climbable surface.  
+
+---
+
+## 🎯 Conclusion  
+
+That’s it! 🎉 You have now **added climbing mechanics** to your **Godot VR game**! 🚀  
+
+✅ **Hands can now grab and climb surfaces.**  
+✅ **Climbable objects are integrated.**  
+
+Now, **test your game in VR** and start climbing! 🧗‍♂️  
+
+---
