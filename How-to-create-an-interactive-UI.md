@@ -12,8 +12,7 @@ For example, in **MetroVR**, we attached our menu to the left hand by making it 
 
 📌 **Example:**  
 ![createUI1](https://github.com/user-attachments/assets/6f3da07c-035a-4ed4-b89e-750725c8b79a)
-
-![Creating the UI - Step 2](doc/createUI2.png)  
+![createUI2](https://github.com/user-attachments/assets/ea46d98a-832f-492d-95f7-8d62a5473fbc)
 
 Once added, adjust some key parameters to get the desired result. The most important settings are:  
 
@@ -24,7 +23,8 @@ Once added, adjust some key parameters to get the desired result. The most impor
 5. **2D Scene Reference** 🖼️ – This links to the actual 2D scene displayed on the screen.  
 
 📌 **Highlighted Parameters:**  
-![Creating the UI - Step 3](doc/createUI3.png)  
+![createUI3](https://github.com/user-attachments/assets/7b44c687-96f5-40e4-90dc-8a965013f777)
+
 
 ---
 
@@ -39,8 +39,8 @@ To create the UI, follow these steps:
 5. **Add a `VBoxContainer` or `HBoxContainer`** to align buttons and elements neatly.  
 
 📌 **Example:**  
-![Creating the UI - Step 4](doc/createUI4.png)  
-![Creating the UI - Step 5](doc/createUI5.png)  
+![createUI4](https://github.com/user-attachments/assets/9592d07c-c5ea-4cb1-b3a0-554f6a6bfacf)
+![createUI5](https://github.com/user-attachments/assets/aa22a342-d4b5-48c7-aa9e-4f2373141357)
 
 After finalizing your menu, adjust the following settings for better performance:  
 
@@ -49,7 +49,8 @@ After finalizing your menu, adjust the following settings for better performance
 ✅ **Set Process Mode to "When Paused"** – Ensures the menu works even when the game is paused.  
 
 📌 **Final Adjustments:**  
-![Creating the UI - Step 6](doc/createUI6.png)  
+![createUI6](https://github.com/user-attachments/assets/f5bec318-79d9-4975-b099-03d68f22ed58)
+
 
 ---
 
@@ -63,7 +64,8 @@ To enhance user interaction, add a **FunctionPointer** as a child of the hand no
 - **Collision Masks**: Ensures the laser only interacts with UI elements.  
 
 📌 **Pointer Configuration Example:**  
-![Creating the UI - Step 10](doc/createUI10.png)  
+![createUI10](https://github.com/user-attachments/assets/8a721916-5172-4289-a908-aa9755e72fe4)
+
 
 ---
 
@@ -77,8 +79,8 @@ The menu script controls the menu’s visibility and game pause state.
 - **Controls visibility of the screen and pointer**.  
 
 📌 **Example Menu Script:**  
-![Menu Script - Step 1](doc/createUI7.png)  
-![Menu Script - Step 2](doc/createUI8.png)  
+![createUI7](https://github.com/user-attachments/assets/6ddb9f17-8385-4c33-938b-6b0796665550)
+![createUI8](https://github.com/user-attachments/assets/c90d3aad-aa2e-4435-9016-e84dfdf4808a)
 
 ---
 
@@ -90,7 +92,8 @@ Finally, add scripts for menu buttons! Here’s an example for a **Reset Button*
 - **Resumes the game** ▶️ after reloading (line 15), ensuring the menu closes.  
 
 📌 **Example Button Script:**  
-![Menu Script - Step 3](doc/createUI9.png)  
+![createUI9](https://github.com/user-attachments/assets/96eeff2b-a577-47bf-9ce3-eb1fd0b5c19f)
+
 
 ---
 
