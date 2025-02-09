@@ -1,2 +1,2 @@
 **A Team Kiwi original game 🥝**  
-[Discord]() **|** [Twitter]()
+[Discord](https://discord.gg/QdvcnQ6rES) **|** [Twitter]()
