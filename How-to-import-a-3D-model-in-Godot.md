@@ -16,7 +16,7 @@ Put your model in the right folder.
 
 https://github.com/user-attachments/assets/f3ae8596-97b8-4791-a971-e4efa689b0a0
 
-### 3. You can drag and drop the model as a son of node.
+### 3. You can drag and drop the model as a son of a node.
 
 Note: If the node is a mob, don't forget to put a Mesh3DInstance as a child of the node in order for the damage effect to work (and use the Mesh in Entities/Effects which is invisible).
 
